@@ -1,0 +1,89 @@
+[
+  {
+    "codigo": "PED-4821",
+    "local": "Cafetería Central",
+    "hora": "11:30",
+    "fecha": "15/09/2026",
+    "recibido": "11:02",
+    "productos": 3,
+    "total": 36,
+    "estado": "preparacion",
+    "items": [
+      {
+        "cantidad": 2,
+        "nombre": "Sándwich de pollo deshilachado",
+        "detalle": "pan francés, agregar queso, sin cebolla",
+        "importe": 23
+      },
+      {
+        "cantidad": 1,
+        "nombre": "Jugo surtido",
+        "detalle": "tamaño grande, sin azúcar",
+        "importe": 9
+      },
+      {
+        "cantidad": 1,
+        "nombre": "Café pasado",
+        "detalle": "empaque para llevar",
+        "importe": 4
+      }
+    ]
+  },
+  {
+    "codigo": "PED-4835",
+    "local": "Café de Biblioteca",
+    "hora": "16:00",
+    "fecha": "15/09/2026",
+    "guardaHasta": "16:15",
+    "productos": 1,
+    "total": 7.5,
+    "estado": "listo",
+    "items": [
+      {
+        "cantidad": 1,
+        "nombre": "Café pasado",
+        "detalle": "empaque para llevar",
+        "importe": 4
+      },
+      {
+        "cantidad": 1,
+        "nombre": "Alfajor de maicena",
+        "importe": 3.5
+      }
+    ]
+  },
+  {
+    "codigo": "PED-4790",
+    "local": "Sanguchería pabellón E",
+    "hora": "12:00",
+    "fecha": "12/09/2026",
+    "productos": 2,
+    "total": 12,
+    "estado": "entregado"
+  },
+  {
+    "codigo": "PED-4712",
+    "local": "Menú Universitario O",
+    "hora": "13:00",
+    "fecha": "09/09/2026",
+    "productos": 1,
+    "total": 14,
+    "estado": "rechazado",
+    "items": [
+      {
+        "cantidad": 1,
+        "nombre": "Menú ejecutivo",
+        "importe": 14
+      }
+    ]
+  },
+  {
+    "codigo": "PED-4655",
+    "local": "Juguería La Fuente",
+    "hora": "10:30",
+    "fecha": "04/09/2026",
+    "productos": 2,
+    "total": 11,
+    "estado": "entregado"
+  }
+]

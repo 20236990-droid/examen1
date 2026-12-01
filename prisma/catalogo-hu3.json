@@ -1,0 +1,1152 @@
+[
+ {
+  "local": {
+   "nombre": "Cafetería Central",
+   "ubicacion": "Pabellón A, primer piso",
+   "horario": "07:00 a 19:00",
+   "preparacion": "12 min",
+   "calificacion": 4.6,
+   "cantidadCalificaciones": 128,
+   "imagen": "/imagenes/cafeteriacentral.jpg",
+   "abierto": true
+  },
+  "productos": [
+   {
+    "nombre": "Sándwich de pollo deshilachado",
+    "precio": 9.5,
+    "categoria": "Desayunos",
+    "descripcion": "Pan francés relleno de pollo deshilachado y salsa criolla.",
+    "imagen": "/imagenes/productos/cafeteria/01-sandwich-de-pollo-deshilachado.jpg",
+    "tiempoPreparacion": 8,
+    "disponible": true
+   },
+   {
+    "nombre": "Pan con palta",
+    "precio": 8.5,
+    "categoria": "Desayunos",
+    "descripcion": "Pan fresco con palta suave, tomate y un toque de sal.",
+    "imagen": "/imagenes/productos/cafeteria/02-pan-con-palta.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Tostadas con mermelada",
+    "precio": 5.5,
+    "categoria": "Desayunos",
+    "descripcion": "Pan tostado con mermelada de fruta y mantequilla.",
+    "imagen": "/imagenes/productos/cafeteria/03-tostadas-con-mermelada.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Café pasado",
+    "precio": 3.5,
+    "categoria": "Desayunos",
+    "descripcion": "Café de aroma intenso, preparado con granos molidos.",
+    "imagen": "/imagenes/productos/cafeteria/04-cafe-pasado.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Ensalada de frutas",
+    "precio": 7,
+    "categoria": "Desayunos",
+    "descripcion": "Frutas frescas de temporada, cortadas en porciones.",
+    "imagen": "/imagenes/productos/cafeteria/05-ensalada-de-frutas.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": false
+   },
+   {
+    "nombre": "Jugo surtido",
+    "precio": 6.5,
+    "categoria": "Desayunos",
+    "descripcion": "Mezcla de frutas frescas licuadas al momento.",
+    "imagen": "/imagenes/productos/cafeteria/06-jugo-surtido.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Chicha morada",
+    "precio": 4.5,
+    "categoria": "Desayunos",
+    "descripcion": "Bebida tradicional de maíz morado con frutas y especias.",
+    "imagen": "/imagenes/productos/cafeteria/07-chicha-morada.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Empanada de carne",
+    "precio": 5,
+    "categoria": "Desayunos",
+    "descripcion": "Masa dorada rellena de carne sazonada y aceituna.",
+    "imagen": "/imagenes/productos/cafeteria/08-empanada-de-carne.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Sándwich mixto",
+    "precio": 8,
+    "categoria": "Sándwiches",
+    "descripcion": "Pan tostado relleno de jamón y queso derretido.",
+    "imagen": "/imagenes/productos/cafeteria/09-sandwich-mixto.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Sándwich de pavo",
+    "precio": 11.5,
+    "categoria": "Sándwiches",
+    "descripcion": "Pan suave con láminas de pavo y vegetales frescos.",
+    "imagen": "/imagenes/productos/cafeteria/10-sandwich-de-pavo.jpg",
+    "tiempoPreparacion": 7,
+    "disponible": true
+   },
+   {
+    "nombre": "Sándwich de atún",
+    "precio": 10,
+    "categoria": "Sándwiches",
+    "descripcion": "Pan fresco con atún sazonado y verduras crujientes.",
+    "imagen": "/imagenes/productos/cafeteria/11-sandwich-de-atun.jpg",
+    "tiempoPreparacion": 7,
+    "disponible": true
+   },
+   {
+    "nombre": "Sándwich de queso",
+    "precio": 7.5,
+    "categoria": "Sándwiches",
+    "descripcion": "Pan dorado relleno de queso suave y fundido.",
+    "imagen": "/imagenes/productos/cafeteria/12-sandwich-de-queso.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Menú ejecutivo",
+    "precio": 15,
+    "categoria": "Menú del día",
+    "descripcion": "Plato del día con acompañamiento y sabor casero.",
+    "imagen": "/imagenes/productos/cafeteria/13-menu-ejecutivo.jpg",
+    "tiempoPreparacion": 10,
+    "disponible": true
+   },
+   {
+    "nombre": "Pollo a la plancha",
+    "precio": 16,
+    "categoria": "Menú del día",
+    "descripcion": "Pechuga de pollo dorada a la plancha con guarnición.",
+    "imagen": "/imagenes/productos/cafeteria/14-pollo-a-la-plancha.jpg",
+    "tiempoPreparacion": 15,
+    "disponible": true
+   },
+   {
+    "nombre": "Arroz con pollo",
+    "precio": 14,
+    "categoria": "Menú del día",
+    "descripcion": "Arroz verde sazonado con culantro y una presa de pollo.",
+    "imagen": "/imagenes/productos/cafeteria/15-arroz-con-pollo.jpg",
+    "tiempoPreparacion": 12,
+    "disponible": true
+   },
+   {
+    "nombre": "Tallarines rojos",
+    "precio": 13,
+    "categoria": "Menú del día",
+    "descripcion": "Pasta bañada en salsa de tomate casera y especias.",
+    "imagen": "/imagenes/productos/cafeteria/16-tallarines-rojos.jpg",
+    "tiempoPreparacion": 12,
+    "disponible": true
+   },
+   {
+    "nombre": "Jugo de naranja",
+    "precio": 7,
+    "categoria": "Jugos y bebidas",
+    "descripcion": "Naranjas frescas exprimidas al momento, servido frío.",
+    "imagen": "/imagenes/productos/cafeteria/17-jugo-de-naranja.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Limonada",
+    "precio": 5,
+    "categoria": "Jugos y bebidas",
+    "descripcion": "Limones frescos exprimidos con agua y hielo.",
+    "imagen": "/imagenes/productos/cafeteria/18-limonada.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Galletas de avena",
+    "precio": 4,
+    "categoria": "Snacks",
+    "descripcion": "Galletas horneadas con avena, de textura crujiente.",
+    "imagen": "/imagenes/productos/cafeteria/19-galletas-de-avena.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Brownie",
+    "precio": 6,
+    "categoria": "Postres",
+    "descripcion": "Bizcocho húmedo de chocolate con sabor intenso.",
+    "imagen": "/imagenes/productos/cafeteria/20-brownie.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Cheesecake",
+    "precio": 9,
+    "categoria": "Postres",
+    "descripcion": "Postre cremoso de queso sobre una base de galleta.",
+    "imagen": "/imagenes/productos/cafeteria/21-cheesecake.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": false
+   },
+   {
+    "nombre": "Capuchino",
+    "precio": 8,
+    "categoria": "Café",
+    "descripcion": "Espresso con leche vaporizada y espuma cremosa.",
+    "imagen": "/imagenes/productos/cafeteria/22-capuchino.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Café americano",
+    "precio": 6,
+    "categoria": "Café",
+    "descripcion": "Espresso diluido con agua caliente, de sabor suave.",
+    "imagen": "/imagenes/productos/cafeteria/23-cafe-americano.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Muffin de chocolate",
+    "precio": 6.5,
+    "categoria": "Postres",
+    "descripcion": "Quequito esponjoso de chocolate, horneado al día.",
+    "imagen": "/imagenes/productos/cafeteria/24-muffin-de-chocolate.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   }
+  ]
+ },
+ {
+  "local": {
+   "nombre": "Sanguchería pabellón E",
+   "ubicacion": "Pabellón E, primer piso",
+   "horario": "08:00 a 18:00",
+   "preparacion": "10 min",
+   "calificacion": 4.3,
+   "abierto": true,
+   "cantidadCalificaciones": 154,
+   "imagen": "/imagenes/sangucheriaE.jpg"
+  },
+  "productos": [
+   {
+    "nombre": "Pan con pollo",
+    "precio": 9,
+    "categoria": "Sánguches",
+    "descripcion": "Pan fresco con pollo deshilachado y verduras.",
+    "imagen": "/imagenes/productos/sangucheria/01-pan-con-pollo.jpg",
+    "tiempoPreparacion": 8,
+    "disponible": true
+   },
+   {
+    "nombre": "Pan con chicharrón",
+    "precio": 12,
+    "categoria": "Sánguches",
+    "descripcion": "Pan crujiente con chicharrón, camote y salsa criolla.",
+    "imagen": "/imagenes/productos/sangucheria/02-pan-con-chicharron.jpg",
+    "tiempoPreparacion": 10,
+    "disponible": true
+   },
+   {
+    "nombre": "Pan con jamón y queso",
+    "precio": 8,
+    "categoria": "Sánguches",
+    "descripcion": "Pan suave relleno de jamón y queso en láminas.",
+    "imagen": "/imagenes/productos/sangucheria/03-pan-con-jamon-y-queso.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Pan con huevo",
+    "precio": 6,
+    "categoria": "Sánguches",
+    "descripcion": "Pan recién hecho con huevo preparado a la plancha.",
+    "imagen": "/imagenes/productos/sangucheria/04-pan-con-huevo.jpg",
+    "tiempoPreparacion": 7,
+    "disponible": true
+   },
+   {
+    "nombre": "Sándwich de pollo",
+    "precio": 10,
+    "categoria": "Sánguches",
+    "descripcion": "Pan tostado con pollo sazonado y vegetales.",
+    "imagen": "/imagenes/productos/sangucheria/05-sandwich-de-pollo.jpg",
+    "tiempoPreparacion": 9,
+    "disponible": true
+   },
+   {
+    "nombre": "Sándwich de atún",
+    "precio": 9.5,
+    "categoria": "Sánguches",
+    "descripcion": "Pan fresco con atún sazonado y verduras crujientes.",
+    "imagen": "/imagenes/productos/sangucheria/06-sandwich-de-atun.jpg",
+    "tiempoPreparacion": 7,
+    "disponible": true
+   },
+   {
+    "nombre": "Sándwich de pavo",
+    "precio": 11,
+    "categoria": "Sánguches",
+    "descripcion": "Pan suave con láminas de pavo y vegetales frescos.",
+    "imagen": "/imagenes/productos/sangucheria/07-sandwich-de-pavo.jpg",
+    "tiempoPreparacion": 7,
+    "disponible": false
+   },
+   {
+    "nombre": "Sándwich vegetariano",
+    "precio": 9,
+    "categoria": "Sánguches",
+    "descripcion": "Pan con verduras frescas y aderezo ligero.",
+    "imagen": "/imagenes/productos/sangucheria/08-sandwich-vegetariano.jpg",
+    "tiempoPreparacion": 8,
+    "disponible": true
+   },
+   {
+    "nombre": "Hamburguesa clásica",
+    "precio": 12,
+    "categoria": "Hamburguesas",
+    "descripcion": "Carne a la parrilla en pan suave con lechuga y tomate.",
+    "imagen": "/imagenes/productos/sangucheria/09-hamburguesa-clasica.jpg",
+    "tiempoPreparacion": 12,
+    "disponible": true
+   },
+   {
+    "nombre": "Hamburguesa con queso",
+    "precio": 14,
+    "categoria": "Hamburguesas",
+    "descripcion": "Hamburguesa de carne con queso fundido y vegetales.",
+    "imagen": "/imagenes/productos/sangucheria/10-hamburguesa-con-queso.jpg",
+    "tiempoPreparacion": 13,
+    "disponible": true
+   },
+   {
+    "nombre": "Hamburguesa doble",
+    "precio": 18,
+    "categoria": "Hamburguesas",
+    "descripcion": "Dos porciones de carne con vegetales y salsa especial.",
+    "imagen": "/imagenes/productos/sangucheria/11-hamburguesa-doble.jpg",
+    "tiempoPreparacion": 16,
+    "disponible": true
+   },
+   {
+    "nombre": "Hamburguesa de pollo",
+    "precio": 13,
+    "categoria": "Hamburguesas",
+    "descripcion": "Filete de pollo en pan suave con lechuga y salsa.",
+    "imagen": "/imagenes/productos/sangucheria/12-hamburguesa-de-pollo.jpg",
+    "tiempoPreparacion": 15,
+    "disponible": true
+   },
+   {
+    "nombre": "Papas fritas",
+    "precio": 7,
+    "categoria": "Complementos",
+    "descripcion": "Bastones de papa dorados, crujientes por fuera.",
+    "imagen": "/imagenes/productos/sangucheria/13-papas-fritas.jpg",
+    "tiempoPreparacion": 8,
+    "disponible": true
+   },
+   {
+    "nombre": "Salchipapa clásica",
+    "precio": 10,
+    "categoria": "Complementos",
+    "descripcion": "Papas fritas con rodajas de salchicha y salsas.",
+    "imagen": "/imagenes/productos/sangucheria/14-salchipapa-clasica.jpg",
+    "tiempoPreparacion": 10,
+    "disponible": true
+   },
+   {
+    "nombre": "Salchipapa especial",
+    "precio": 13,
+    "categoria": "Complementos",
+    "descripcion": "Papas y salchichas con acompañamientos y salsas.",
+    "imagen": "/imagenes/productos/sangucheria/15-salchipapa-especial.jpg",
+    "tiempoPreparacion": 12,
+    "disponible": true
+   },
+   {
+    "nombre": "Tequeños de queso",
+    "precio": 9,
+    "categoria": "Complementos",
+    "descripcion": "Rollitos crujientes rellenos de queso derretido.",
+    "imagen": "/imagenes/productos/sangucheria/16-tequenos-de-queso.jpg",
+    "tiempoPreparacion": 8,
+    "disponible": true
+   },
+   {
+    "nombre": "Gaseosa personal",
+    "precio": 4,
+    "categoria": "Bebidas",
+    "descripcion": "Bebida gaseosa individual, servida bien fría.",
+    "imagen": "/imagenes/productos/sangucheria/17-gaseosa-personal.jpg",
+    "tiempoPreparacion": 1,
+    "disponible": true
+   },
+   {
+    "nombre": "Agua mineral",
+    "precio": 3,
+    "categoria": "Bebidas",
+    "descripcion": "Agua embotellada para acompañar tus comidas.",
+    "imagen": "/imagenes/productos/sangucheria/18-agua-mineral.jpg",
+    "tiempoPreparacion": 1,
+    "disponible": true
+   },
+   {
+    "nombre": "Limonada",
+    "precio": 5,
+    "categoria": "Bebidas",
+    "descripcion": "Limones frescos exprimidos con agua y hielo.",
+    "imagen": "/imagenes/productos/sangucheria/19-limonada.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": false
+   },
+   {
+    "nombre": "Chicha morada",
+    "precio": 5,
+    "categoria": "Bebidas",
+    "descripcion": "Bebida tradicional de maíz morado con frutas y especias.",
+    "imagen": "/imagenes/productos/sangucheria/20-chicha-morada.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Empanada de pollo",
+    "precio": 5.5,
+    "categoria": "Snacks",
+    "descripcion": "Masa horneada rellena de pollo sazonado.",
+    "imagen": "/imagenes/productos/sangucheria/21-empanada-de-pollo.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Empanada de carne",
+    "precio": 5.5,
+    "categoria": "Snacks",
+    "descripcion": "Masa dorada rellena de carne sazonada y aceituna.",
+    "imagen": "/imagenes/productos/sangucheria/22-empanada-de-carne.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Galleta de chocolate",
+    "precio": 4,
+    "categoria": "Snacks",
+    "descripcion": "Galleta crocante con sabor a cacao y chispas.",
+    "imagen": "/imagenes/productos/sangucheria/23-galleta-de-chocolate.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Brownie",
+    "precio": 6,
+    "categoria": "Snacks",
+    "descripcion": "Bizcocho húmedo de chocolate con sabor intenso.",
+    "imagen": "/imagenes/productos/sangucheria/24-brownie.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   }
+  ]
+ },
+ {
+  "local": {
+   "nombre": "Café de Biblioteca",
+   "ubicacion": "Biblioteca, piso 1",
+   "horario": "08:00 a 20:00",
+   "preparacion": "6 min",
+   "calificacion": 4.8,
+   "cantidadCalificaciones": 95,
+   "imagen": "/imagenes/biblioteca.jpg",
+   "abierto": true
+  },
+  "productos": [
+   {
+    "nombre": "Café americano",
+    "precio": 6,
+    "categoria": "Café",
+    "descripcion": "Espresso diluido con agua caliente, de sabor suave.",
+    "imagen": "/imagenes/productos/biblioteca/01-cafe-americano.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Capuchino",
+    "precio": 8,
+    "categoria": "Café",
+    "descripcion": "Espresso con leche vaporizada y espuma cremosa.",
+    "imagen": "/imagenes/productos/biblioteca/02-capuchino.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Latte",
+    "precio": 9,
+    "categoria": "Café",
+    "descripcion": "Espresso combinado con abundante leche cremosa.",
+    "imagen": "/imagenes/productos/biblioteca/03-latte.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Espresso",
+    "precio": 5,
+    "categoria": "Café",
+    "descripcion": "Café concentrado de aroma profundo y cuerpo intenso.",
+    "imagen": "/imagenes/productos/biblioteca/04-espresso.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Mocaccino",
+    "precio": 10,
+    "categoria": "Café",
+    "descripcion": "Café con leche y chocolate, cubierto de espuma.",
+    "imagen": "/imagenes/productos/biblioteca/05-mocaccino.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Café con leche",
+    "precio": 7,
+    "categoria": "Café",
+    "descripcion": "Café recién preparado mezclado con leche caliente.",
+    "imagen": "/imagenes/productos/biblioteca/06-cafe-con-leche.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Café pasado",
+    "precio": 5,
+    "categoria": "Café",
+    "descripcion": "Café de aroma intenso, preparado con granos molidos.",
+    "imagen": "/imagenes/productos/biblioteca/07-cafe-pasado.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Chocolate caliente",
+    "precio": 8,
+    "categoria": "Café",
+    "descripcion": "Bebida caliente de cacao con leche, suave y cremosa.",
+    "imagen": "/imagenes/productos/biblioteca/08-chocolate-caliente.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Té de manzanilla",
+    "precio": 4.5,
+    "categoria": "Infusiones",
+    "descripcion": "Infusión aromática de manzanilla, servida caliente.",
+    "imagen": "/imagenes/productos/biblioteca/09-te-de-manzanilla.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Té verde",
+    "precio": 5,
+    "categoria": "Infusiones",
+    "descripcion": "Infusión ligera de hojas de té verde.",
+    "imagen": "/imagenes/productos/biblioteca/10-te-verde.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Té negro",
+    "precio": 5,
+    "categoria": "Infusiones",
+    "descripcion": "Infusión de té negro con aroma y sabor intensos.",
+    "imagen": "/imagenes/productos/biblioteca/11-te-negro.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Infusión de frutos rojos",
+    "precio": 6,
+    "categoria": "Infusiones",
+    "descripcion": "Bebida aromática de frutos rojos, de sabor frutal.",
+    "imagen": "/imagenes/productos/biblioteca/12-infusion-de-frutos-rojos.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Croissant de mantequilla",
+    "precio": 7,
+    "categoria": "Pastelería",
+    "descripcion": "Hojaldre dorado de capas delicadas y sabor a mantequilla.",
+    "imagen": "/imagenes/productos/biblioteca/13-croissant-de-mantequilla.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Croissant de jamón y queso",
+    "precio": 10,
+    "categoria": "Pastelería",
+    "descripcion": "Hojaldre relleno de jamón y queso fundido.",
+    "imagen": "/imagenes/productos/biblioteca/14-croissant-de-jamon-y-queso.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": false
+   },
+   {
+    "nombre": "Muffin de vainilla",
+    "precio": 6,
+    "categoria": "Pastelería",
+    "descripcion": "Quequito esponjoso con delicado aroma de vainilla.",
+    "imagen": "/imagenes/productos/biblioteca/15-muffin-de-vainilla.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Muffin de chocolate",
+    "precio": 6.5,
+    "categoria": "Pastelería",
+    "descripcion": "Quequito esponjoso de chocolate, horneado al día.",
+    "imagen": "/imagenes/productos/biblioteca/16-muffin-de-chocolate.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Brownie",
+    "precio": 7,
+    "categoria": "Postres",
+    "descripcion": "Bizcocho húmedo de chocolate con sabor intenso.",
+    "imagen": "/imagenes/productos/biblioteca/17-brownie.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Cheesecake de fresa",
+    "precio": 10,
+    "categoria": "Postres",
+    "descripcion": "Tarta cremosa de queso con cobertura de fresas.",
+    "imagen": "/imagenes/productos/biblioteca/18-cheesecake-de-fresa.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": false
+   },
+   {
+    "nombre": "Torta de chocolate",
+    "precio": 9,
+    "categoria": "Postres",
+    "descripcion": "Porción de torta esponjosa con crema de chocolate.",
+    "imagen": "/imagenes/productos/biblioteca/19-torta-de-chocolate.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Galletas de avena",
+    "precio": 4,
+    "categoria": "Postres",
+    "descripcion": "Galletas horneadas con avena, de textura crujiente.",
+    "imagen": "/imagenes/productos/biblioteca/20-galletas-de-avena.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Sándwich mixto",
+    "precio": 9,
+    "categoria": "Sánguches",
+    "descripcion": "Pan tostado relleno de jamón y queso derretido.",
+    "imagen": "/imagenes/productos/biblioteca/21-sandwich-mixto.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Pan con palta",
+    "precio": 8,
+    "categoria": "Sánguches",
+    "descripcion": "Pan fresco con palta suave, tomate y un toque de sal.",
+    "imagen": "/imagenes/productos/biblioteca/22-pan-con-palta.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Agua mineral",
+    "precio": 3,
+    "categoria": "Bebidas",
+    "descripcion": "Agua embotellada para acompañar tus comidas.",
+    "imagen": "/imagenes/productos/biblioteca/23-agua-mineral.jpg",
+    "tiempoPreparacion": 1,
+    "disponible": true
+   },
+   {
+    "nombre": "Limonada",
+    "precio": 5.5,
+    "categoria": "Bebidas",
+    "descripcion": "Limones frescos exprimidos con agua y hielo.",
+    "imagen": "/imagenes/productos/biblioteca/24-limonada.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   }
+  ]
+ },
+ {
+  "local": {
+   "nombre": "Menú Universitario O",
+   "ubicacion": "Pabellón O",
+   "horario": "11:30 a 15:00",
+   "preparacion": "15 min",
+   "calificacion": 4.5,
+   "cantidadCalificaciones": 120,
+   "imagen": "/imagenes/menuO.jpg",
+   "abierto": true
+  },
+  "productos": [
+   {
+    "nombre": "Menú de pollo a la plancha",
+    "precio": 14,
+    "categoria": "Menús",
+    "descripcion": "Pollo dorado a la plancha con arroz y guarnición del día.",
+    "imagen": "/imagenes/productos/menu/01-menu-de-pollo-a-la-plancha.jpg",
+    "tiempoPreparacion": 12,
+    "disponible": true
+   },
+   {
+    "nombre": "Menú de arroz con pollo",
+    "precio": 13,
+    "categoria": "Menús",
+    "descripcion": "Arroz verde con pollo sazonado y acompañamiento.",
+    "imagen": "/imagenes/productos/menu/02-menu-de-arroz-con-pollo.jpg",
+    "tiempoPreparacion": 10,
+    "disponible": true
+   },
+   {
+    "nombre": "Menú de tallarines rojos",
+    "precio": 13,
+    "categoria": "Menús",
+    "descripcion": "Tallarines en salsa de tomate con guarnición del día.",
+    "imagen": "/imagenes/productos/menu/03-menu-de-tallarines-rojos.jpg",
+    "tiempoPreparacion": 10,
+    "disponible": true
+   },
+   {
+    "nombre": "Menú de lomo saltado",
+    "precio": 16,
+    "categoria": "Menús",
+    "descripcion": "Carne salteada con cebolla, tomate, arroz y papas.",
+    "imagen": "/imagenes/productos/menu/04-menu-de-lomo-saltado.jpg",
+    "tiempoPreparacion": 15,
+    "disponible": true
+   },
+   {
+    "nombre": "Menú de ají de gallina",
+    "precio": 15,
+    "categoria": "Menús",
+    "descripcion": "Pollo en crema de ají amarillo, con arroz y papa.",
+    "imagen": "/imagenes/productos/menu/05-menu-de-aji-de-gallina.jpg",
+    "tiempoPreparacion": 12,
+    "disponible": true
+   },
+   {
+    "nombre": "Menú de seco de res",
+    "precio": 16,
+    "categoria": "Menús",
+    "descripcion": "Carne de res guisada con culantro y acompañamiento.",
+    "imagen": "/imagenes/productos/menu/06-menu-de-seco-de-res.jpg",
+    "tiempoPreparacion": 12,
+    "disponible": false
+   },
+   {
+    "nombre": "Menú de estofado de pollo",
+    "precio": 14,
+    "categoria": "Menús",
+    "descripcion": "Pollo guisado con verduras, salsa casera y arroz.",
+    "imagen": "/imagenes/productos/menu/07-menu-de-estofado-de-pollo.jpg",
+    "tiempoPreparacion": 12,
+    "disponible": true
+   },
+   {
+    "nombre": "Menú vegetariano",
+    "precio": 13,
+    "categoria": "Menús",
+    "descripcion": "Preparación del día con verduras y guarniciones.",
+    "imagen": "/imagenes/productos/menu/08-menu-vegetariano.jpg",
+    "tiempoPreparacion": 10,
+    "disponible": true
+   },
+   {
+    "nombre": "Papa rellena",
+    "precio": 12,
+    "categoria": "Platos a la carta",
+    "descripcion": "Papa amarilla rellena de carne, huevo y aceituna, dorada al momento.",
+    "imagen": "/imagenes/productos/menu/09-papa-rellena.jpg",
+    "tiempoPreparacion": 12,
+    "disponible": true
+   },
+   {
+    "nombre": "Lomo saltado",
+    "precio": 20,
+    "categoria": "Platos a la carta",
+    "descripcion": "Tiras de res salteadas con cebolla, tomate y papas.",
+    "imagen": "/imagenes/productos/menu/10-lomo-saltado.jpg",
+    "tiempoPreparacion": 18,
+    "disponible": true
+   },
+   {
+    "nombre": "Tallarín saltado",
+    "precio": 18,
+    "categoria": "Platos a la carta",
+    "descripcion": "Tallarines salteados con verduras y salsa oriental.",
+    "imagen": "/imagenes/productos/menu/11-tallarin-saltado.jpg",
+    "tiempoPreparacion": 18,
+    "disponible": true
+   },
+   {
+    "nombre": "Arroz chaufa",
+    "precio": 16,
+    "categoria": "Platos a la carta",
+    "descripcion": "Arroz salteado al wok con huevo y cebolla china.",
+    "imagen": "/imagenes/productos/menu/12-arroz-chaufa.jpg",
+    "tiempoPreparacion": 16,
+    "disponible": true
+   },
+   {
+    "nombre": "Ensalada mixta",
+    "precio": 9,
+    "categoria": "Ensaladas",
+    "descripcion": "Lechuga, tomate y verduras frescas con aliño ligero.",
+    "imagen": "/imagenes/productos/menu/13-ensalada-mixta.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Ensalada de pollo",
+    "precio": 13,
+    "categoria": "Ensaladas",
+    "descripcion": "Verduras frescas acompañadas de pollo en tiras.",
+    "imagen": "/imagenes/productos/menu/14-ensalada-de-pollo.jpg",
+    "tiempoPreparacion": 9,
+    "disponible": true
+   },
+   {
+    "nombre": "Ensalada de quinua",
+    "precio": 12,
+    "categoria": "Ensaladas",
+    "descripcion": "Quinua cocida mezclada con verduras y aliño cítrico.",
+    "imagen": "/imagenes/productos/menu/15-ensalada-de-quinua.jpg",
+    "tiempoPreparacion": 7,
+    "disponible": true
+   },
+   {
+    "nombre": "Ensalada de verduras",
+    "precio": 8,
+    "categoria": "Ensaladas",
+    "descripcion": "Selección de verduras frescas con aderezo ligero.",
+    "imagen": "/imagenes/productos/menu/16-ensalada-de-verduras.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Sopa del día",
+    "precio": 5,
+    "categoria": "Entradas",
+    "descripcion": "Sopa casera caliente, preparada con ingredientes del día.",
+    "imagen": "/imagenes/productos/menu/17-sopa-del-dia.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Papa a la huancaína",
+    "precio": 6,
+    "categoria": "Entradas",
+    "descripcion": "Papas cocidas con salsa cremosa de ají y queso.",
+    "imagen": "/imagenes/productos/menu/18-papa-a-la-huancaina.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Causa de pollo",
+    "precio": 7,
+    "categoria": "Entradas",
+    "descripcion": "Papa amarilla prensada y rellena de pollo sazonado.",
+    "imagen": "/imagenes/productos/menu/19-causa-de-pollo.jpg",
+    "tiempoPreparacion": 8,
+    "disponible": false
+   },
+   {
+    "nombre": "Crema de verduras",
+    "precio": 5.5,
+    "categoria": "Entradas",
+    "descripcion": "Crema suave elaborada con verduras cocidas.",
+    "imagen": "/imagenes/productos/menu/20-crema-de-verduras.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Chicha morada",
+    "precio": 4,
+    "categoria": "Bebidas",
+    "descripcion": "Bebida tradicional de maíz morado con frutas y especias.",
+    "imagen": "/imagenes/productos/menu/21-chicha-morada.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Limonada",
+    "precio": 4,
+    "categoria": "Bebidas",
+    "descripcion": "Limones frescos exprimidos con agua y hielo.",
+    "imagen": "/imagenes/productos/menu/22-limonada.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Agua mineral",
+    "precio": 3,
+    "categoria": "Bebidas",
+    "descripcion": "Agua embotellada para acompañar tus comidas.",
+    "imagen": "/imagenes/productos/menu/23-agua-mineral.jpg",
+    "tiempoPreparacion": 1,
+    "disponible": true
+   },
+   {
+    "nombre": "Gelatina",
+    "precio": 4,
+    "categoria": "Postres",
+    "descripcion": "Postre fresco y ligero de sabor frutal.",
+    "imagen": "/imagenes/productos/menu/24-gelatina.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   }
+  ]
+ },
+ {
+  "local": {
+   "nombre": "Juguería La Fuente",
+   "ubicacion": "Patio central",
+   "horario": "Abre mañana 09:00",
+   "preparacion": "8 min",
+   "calificacion": 4.5,
+   "cantidadCalificaciones": 58,
+   "imagen": "/imagenes/jugueria.jpg",
+   "abierto": false
+  },
+  "productos": [
+   {
+    "nombre": "Jugo de naranja",
+    "precio": 7,
+    "categoria": "Jugos",
+    "descripcion": "Naranjas frescas exprimidas al momento, servido frío.",
+    "imagen": "/imagenes/productos/jugueria/01-jugo-de-naranja.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Jugo de papaya",
+    "precio": 6,
+    "categoria": "Jugos",
+    "descripcion": "Papaya madura licuada, de textura suave y fresca.",
+    "imagen": "/imagenes/productos/jugueria/02-jugo-de-papaya.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Jugo de piña",
+    "precio": 6,
+    "categoria": "Jugos",
+    "descripcion": "Piña natural licuada, de sabor dulce y refrescante.",
+    "imagen": "/imagenes/productos/jugueria/03-jugo-de-pina.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Jugo de fresa",
+    "precio": 7.5,
+    "categoria": "Jugos",
+    "descripcion": "Fresas frescas licuadas para una bebida frutal.",
+    "imagen": "/imagenes/productos/jugueria/04-jugo-de-fresa.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Jugo surtido",
+    "precio": 7,
+    "categoria": "Jugos",
+    "descripcion": "Mezcla de frutas frescas licuadas al momento.",
+    "imagen": "/imagenes/productos/jugueria/05-jugo-surtido.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Jugo de mango",
+    "precio": 8,
+    "categoria": "Jugos",
+    "descripcion": "Mango maduro licuado, dulce y de textura cremosa.",
+    "imagen": "/imagenes/productos/jugueria/06-jugo-de-mango.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Jugo de maracuyá",
+    "precio": 6.5,
+    "categoria": "Jugos",
+    "descripcion": "Pulpa de maracuyá con agua, de sabor cítrico.",
+    "imagen": "/imagenes/productos/jugueria/07-jugo-de-maracuya.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": false
+   },
+   {
+    "nombre": "Jugo de sandía",
+    "precio": 6,
+    "categoria": "Jugos",
+    "descripcion": "Sandía fresca licuada, ligera y refrescante.",
+    "imagen": "/imagenes/productos/jugueria/08-jugo-de-sandia.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Batido de plátano",
+    "precio": 8,
+    "categoria": "Batidos",
+    "descripcion": "Plátano maduro licuado con leche, suave y cremoso.",
+    "imagen": "/imagenes/productos/jugueria/09-batido-de-platano.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Batido de fresa",
+    "precio": 9,
+    "categoria": "Batidos",
+    "descripcion": "Fresas licuadas con leche, de textura cremosa.",
+    "imagen": "/imagenes/productos/jugueria/10-batido-de-fresa.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Batido de chocolate",
+    "precio": 9.5,
+    "categoria": "Batidos",
+    "descripcion": "Leche batida con chocolate, de sabor intenso.",
+    "imagen": "/imagenes/productos/jugueria/11-batido-de-chocolate.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Batido de vainilla",
+    "precio": 8.5,
+    "categoria": "Batidos",
+    "descripcion": "Leche batida con vainilla, dulce y aromática.",
+    "imagen": "/imagenes/productos/jugueria/12-batido-de-vainilla.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Ensalada de frutas",
+    "precio": 9,
+    "categoria": "Frutas",
+    "descripcion": "Frutas frescas de temporada, cortadas en porciones.",
+    "imagen": "/imagenes/productos/jugueria/13-ensalada-de-frutas.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Ensalada con yogur",
+    "precio": 11,
+    "categoria": "Frutas",
+    "descripcion": "Frutas variadas acompañadas de yogur cremoso.",
+    "imagen": "/imagenes/productos/jugueria/14-ensalada-con-yogur.jpg",
+    "tiempoPreparacion": 6,
+    "disponible": true
+   },
+   {
+    "nombre": "Bowl de frutas",
+    "precio": 12,
+    "categoria": "Frutas",
+    "descripcion": "Tazón de frutas frescas cortadas y listas para disfrutar.",
+    "imagen": "/imagenes/productos/jugueria/15-bowl-de-frutas.jpg",
+    "tiempoPreparacion": 7,
+    "disponible": false
+   },
+   {
+    "nombre": "Porción de papaya",
+    "precio": 5,
+    "categoria": "Frutas",
+    "descripcion": "Papaya fresca cortada en cubos, lista para servir.",
+    "imagen": "/imagenes/productos/jugueria/16-porcion-de-papaya.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Limonada clásica",
+    "precio": 5,
+    "categoria": "Bebidas",
+    "descripcion": "Limonada natural con agua y hielo, muy refrescante.",
+    "imagen": "/imagenes/productos/jugueria/17-limonada-clasica.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Limonada de hierbabuena",
+    "precio": 6,
+    "categoria": "Bebidas",
+    "descripcion": "Limón fresco con hojas de hierbabuena y hielo.",
+    "imagen": "/imagenes/productos/jugueria/18-limonada-de-hierbabuena.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Chicha morada",
+    "precio": 5,
+    "categoria": "Bebidas",
+    "descripcion": "Bebida tradicional de maíz morado con frutas y especias.",
+    "imagen": "/imagenes/productos/jugueria/19-chicha-morada.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   },
+   {
+    "nombre": "Agua mineral",
+    "precio": 3,
+    "categoria": "Bebidas",
+    "descripcion": "Agua embotellada para acompañar tus comidas.",
+    "imagen": "/imagenes/productos/jugueria/20-agua-mineral.jpg",
+    "tiempoPreparacion": 1,
+    "disponible": true
+   },
+   {
+    "nombre": "Pan con palta",
+    "precio": 8,
+    "categoria": "Complementos",
+    "descripcion": "Pan fresco con palta suave, tomate y un toque de sal.",
+    "imagen": "/imagenes/productos/jugueria/21-pan-con-palta.jpg",
+    "tiempoPreparacion": 5,
+    "disponible": true
+   },
+   {
+    "nombre": "Tostadas integrales",
+    "precio": 6,
+    "categoria": "Complementos",
+    "descripcion": "Rebanadas de pan integral tostadas y crujientes.",
+    "imagen": "/imagenes/productos/jugueria/22-tostadas-integrales.jpg",
+    "tiempoPreparacion": 4,
+    "disponible": true
+   },
+   {
+    "nombre": "Yogur con granola",
+    "precio": 9,
+    "categoria": "Complementos",
+    "descripcion": "Yogur cremoso con granola crocante.",
+    "imagen": "/imagenes/productos/jugueria/23-yogur-con-granola.jpg",
+    "tiempoPreparacion": 3,
+    "disponible": true
+   },
+   {
+    "nombre": "Galletas de avena",
+    "precio": 4,
+    "categoria": "Complementos",
+    "descripcion": "Galletas horneadas con avena, de textura crujiente.",
+    "imagen": "/imagenes/productos/jugueria/24-galletas-de-avena.jpg",
+    "tiempoPreparacion": 2,
+    "disponible": true
+   }
+  ]
+ }
+]

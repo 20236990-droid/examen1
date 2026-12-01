@@ -1,0 +1,241 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ============================ HU-1 — Cuenta ============================
+
+enum Sede {
+  monterrico
+  surco
+}
+
+model usuarios {
+  id         Int     @id @default(autoincrement())
+  nombres    String  @db.VarChar(50)
+  apellidos  String  @db.VarChar(50)
+  correo     String  @unique @db.VarChar(50)
+  telefono   String  @unique @db.Char(9)
+  contrasena String  @db.VarChar(50)
+
+  // ---- HU-3, HU-4 y HU-5 ----
+  carrito Carrito?
+  pedidos Pedido[]
+}
+
+model locales {
+  id         Int     @id @default(autoincrement())
+  nombre     String  @unique @db.VarChar(50)
+  ruc        String  @unique @db.Char(11)
+  sede       Sede
+  ubicacion  String  @db.VarChar(200)
+  correo     String  @unique @db.VarChar(150)
+  telefono   String  @unique @db.Char(9)
+  contrasena String  @db.VarChar(50)
+
+  // ---- campos agregados por HU-2 ----
+  descripcion    String      @default("") @db.VarChar(240)
+  correoContacto String      @default("") @db.VarChar(150)
+  logoUrl        String      @default("")
+  fotos          String[]    @default([])
+  estado         EstadoLocal @default(cerrado)
+
+  // ---- campo agregado por HU-3 (valoración mostrada en el listado de locales) ----
+  calificacion           Float @default(0)
+  cantidadCalificaciones Int   @default(0)
+
+  horario    horarios[]
+  categorias categorias[]
+  productos  productos[]
+  carritos   Carrito[]
+  pedidos    Pedido[]
+}
+
+// ======================== HU-2 — Local y carta ========================
+
+enum EstadoLocal {
+  abierto
+  suspendido
+  cerrado
+}
+
+enum Disponibilidad {
+  disponible
+  agotado
+  retirado
+}
+
+enum TipoSeleccion {
+  unica
+  multiple
+}
+
+enum DiaSemana {
+  lunes
+  martes
+  miercoles
+  jueves
+  viernes
+  sabado
+  domingo
+}
+
+// Un registro por día de la semana y por local.
+model horarios {
+  id       Int       @id @default(autoincrement())
+  localId  Int
+  dia      DiaSemana
+  abierto  Boolean   @default(false)
+  apertura String?   @db.VarChar(5) // "07:30"; null si ese día no abre
+  cierre   String?   @db.VarChar(5)
+
+  local locales @relation(fields: [localId], references: [id], onDelete: Cascade)
+
+  @@unique([localId, dia])
+}
+
+model categorias {
+  id      Int    @id @default(autoincrement())
+  localId Int
+  nombre  String @db.VarChar(40)
+  orden   Int
+
+  local     locales     @relation(fields: [localId], references: [id], onDelete: Cascade)
+  productos productos[]
+
+  @@unique([localId, nombre])
+}
+
+model productos {
+  id                   Int            @id @default(autoincrement())
+  localId              Int
+  categoriaId          Int
+  nombre               String         @db.VarChar(60)
+  descripcion          String         @default("") @db.VarChar(160)
+  precioCent           Int // en céntimos: 950 = S/ 9.50
+  tiempoPreparacionMin Int
+  disponibilidad       Disponibilidad @default(disponible)
+  fotoUrl              String
+
+  local          locales           @relation(fields: [localId], references: [id], onDelete: Cascade)
+  // Sin onDelete: no se puede borrar una categoría que todavía tiene productos.
+  categoria      categorias        @relation(fields: [categoriaId], references: [id])
+  gruposOpciones  grupos_opciones[]
+  detallesCarrito DetalleCarrito[]
+}
+
+model grupos_opciones {
+  id            Int           @id @default(autoincrement())
+  productoId    Int
+  nombre        String        @db.VarChar(40)
+  tipoSeleccion TipoSeleccion @default(unica)
+  obligatorio   Boolean       @default(false)
+
+  producto     productos      @relation(fields: [productoId], references: [id], onDelete: Cascade)
+  alternativas alternativas[]
+}
+
+model alternativas {
+  id              Int    @id @default(autoincrement())
+  grupoId         Int
+  nombre          String @db.VarChar(40)
+  precioExtraCent Int    @default(0)
+
+  grupo           grupos_opciones @relation(fields: [grupoId], references: [id], onDelete: Cascade)
+  opcionesCarrito OpcionCarrito[]
+}
+
+// ====================== HU-3 — Catálogo y carrito ======================
+// El catálogo (locales, productos, grupos y alternativas) es el de HU-2: lo que el local edita
+// en su carta es lo que ve el comensal. HU-3 solo agrega el carrito.
+
+model Carrito {
+  id        Int  @id @default(autoincrement())
+  usuarioId Int  @unique
+  localId   Int?
+
+  usuario usuarios @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+  local   locales? @relation(fields: [localId], references: [id])
+
+  detalles DetalleCarrito[]
+}
+
+model DetalleCarrito {
+  id       Int     @id @default(autoincrement())
+  cantidad Int     @default(1)
+  nota     String?
+
+  carritoId Int
+  carrito   Carrito @relation(fields: [carritoId], references: [id], onDelete: Cascade)
+
+  productoId Int
+  producto   productos @relation(fields: [productoId], references: [id], onDelete: Cascade)
+
+  opciones OpcionCarrito[]
+}
+
+// Alternativa elegida dentro de un detalle del carrito.
+model OpcionCarrito {
+  id Int @id @default(autoincrement())
+
+  detalleId Int
+  detalle   DetalleCarrito @relation(fields: [detalleId], references: [id], onDelete: Cascade)
+
+  opcionId Int
+  opcion   alternativas @relation(fields: [opcionId], references: [id], onDelete: Cascade)
+
+  @@unique([detalleId, opcionId])
+}
+
+// ===================== HU-4 — Pedidos / HU-5 — Bandeja =====================
+// El pedido se crea a partir del carrito de HU-3 (el servidor calcula importes y total).
+// HU-5 usa estas mismas tablas: el local ve los pedidos de su `localId` y cambia su estado.
+
+model Pedido {
+  id          Int     @id @default(autoincrement())
+  codigo      String  @unique @db.VarChar(10) // PED-4901
+  fecha       String  @db.VarChar(10) // 29/11/2026
+  franja      String  @db.VarChar(5) // hora de recojo: 11:30
+  recibido    String  @db.VarChar(5) // hora en que se recibió el pedido
+  guardaHasta String? @db.VarChar(5) // solo cuando está "listo"
+  total       Decimal @db.Decimal(10, 2)
+  // recibido -> preparacion -> listo -> entregado. Salidas: rechazado (lo hace el local), cancelado (lo hace el comensal)
+  // y no_recogido (el local lo marca cuando el comensal no vino). HU-4 crea el pedido en "recibido"; HU-5 lo hace avanzar.
+  estado      String  @default("recibido") @db.VarChar(20)
+
+  // ---- campos agregados por HU-5 (bandeja del local) ----
+  preparacionEn  DateTime? // cuándo pasó a "preparacion"
+  listoEn        DateTime? // cuándo pasó a "listo"
+  entregadoEn    DateTime? // cuándo se entregó
+  motivoRechazo  String?   @db.VarChar(60) // obligatorio al rechazar; lo ve el comensal
+  detalleRechazo String?   @db.VarChar(160)
+
+  usuarioId Int
+  usuario   usuarios @relation(fields: [usuarioId], references: [id])
+
+  localId Int
+  local   locales @relation(fields: [localId], references: [id])
+
+  items PedidoItem[]
+}
+
+// Productos de cada pedido. Se guarda el nombre y el importe del momento de la compra.
+model PedidoItem {
+  id       Int     @id @default(autoincrement())
+  nombre   String
+  detalle  String  @default("")
+  cantidad Int
+  importe  Decimal @db.Decimal(10, 2)
+
+  pedidoId Int
+  pedido   Pedido @relation(fields: [pedidoId], references: [id], onDelete: Cascade)
+}

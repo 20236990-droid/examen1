@@ -1,0 +1,342 @@
+{
+  "local": "Cafetería Central",
+  "fecha": "15/09/2026",
+  "comensales": [
+    {
+      "nombres": "Lucía",
+      "apellidos": "Farfán Delgado",
+      "correo": "lucia.farfan@aloe.ulima.edu.pe",
+      "telefono": "900200001"
+    },
+    {
+      "nombres": "Diego",
+      "apellidos": "Salazar Trigoso",
+      "correo": "diego.salazar@aloe.ulima.edu.pe",
+      "telefono": "900200002"
+    },
+    {
+      "nombres": "Camila",
+      "apellidos": "Ayala Quispe",
+      "correo": "camila.ayala@aloe.ulima.edu.pe",
+      "telefono": "900200003"
+    },
+    {
+      "nombres": "Andrea",
+      "apellidos": "Núñez Lozano",
+      "correo": "andrea.nunez@aloe.ulima.edu.pe",
+      "telefono": "900200004"
+    },
+    {
+      "nombres": "Joaquín",
+      "apellidos": "Bravo Ríos",
+      "correo": "joaquin.bravo@aloe.ulima.edu.pe",
+      "telefono": "900200005"
+    },
+    {
+      "nombres": "Valeria",
+      "apellidos": "Ríos Campos",
+      "correo": "valeria.rios@aloe.ulima.edu.pe",
+      "telefono": "900200006"
+    },
+    {
+      "nombres": "Marco",
+      "apellidos": "Paredes Vega",
+      "correo": "marco.paredes@aloe.ulima.edu.pe",
+      "telefono": "900200007"
+    },
+    {
+      "nombres": "Renzo",
+      "apellidos": "Vílchez Paredes",
+      "correo": "renzo.vilchez@aloe.ulima.edu.pe",
+      "telefono": "900200008"
+    },
+    {
+      "nombres": "Paula",
+      "apellidos": "Zegarra Ruiz",
+      "correo": "paula.zegarra@aloe.ulima.edu.pe",
+      "telefono": "900200009"
+    },
+    {
+      "nombres": "Sofía",
+      "apellidos": "Cárdenas Loayza",
+      "correo": "sofia.cardenas@aloe.ulima.edu.pe",
+      "telefono": "900200010"
+    }
+  ],
+  "pedidos": [
+    {
+      "codigo": "PED-4842",
+      "comensal": "mateo.rojas@aloe.ulima.edu.pe",
+      "hora": "11:30",
+      "recibido": "11:05",
+      "estado": "recibido",
+      "items": [
+        {
+          "cantidad": 2,
+          "nombre": "Sándwich de pollo deshilachado",
+          "importe": 23,
+          "detalle": "Pan francés, Agregar queso, nota: sin cebolla, por favor."
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Jugo surtido",
+          "importe": 9
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Café pasado",
+          "importe": 4,
+          "detalle": "Empaque para llevar"
+        }
+      ]
+    },
+    {
+      "codigo": "PED-4843",
+      "comensal": "lucia.farfan@aloe.ulima.edu.pe",
+      "hora": "11:30",
+      "recibido": "11:08",
+      "estado": "recibido",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Menú ejecutivo",
+          "importe": 12
+        }
+      ]
+    },
+    {
+      "codigo": "PED-4845",
+      "comensal": "diego.salazar@aloe.ulima.edu.pe",
+      "hora": "12:00",
+      "recibido": "11:10",
+      "estado": "recibido",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Arroz con pollo",
+          "importe": 11
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Limonada",
+          "importe": 7
+        }
+      ]
+    },
+    {
+      "codigo": "PED-4830",
+      "comensal": "camila.ayala@aloe.ulima.edu.pe",
+      "hora": "12:00",
+      "recibido": "10:50",
+      "estado": "preparacion",
+      "items": [
+        {
+          "cantidad": 2,
+          "nombre": "Menú ejecutivo",
+          "importe": 24
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Chicha morada",
+          "importe": 8
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Brownie",
+          "importe": 8
+        }
+      ],
+      "preparacion": "11:05"
+    },
+    {
+      "codigo": "PED-4850",
+      "comensal": "andrea.nunez@aloe.ulima.edu.pe",
+      "hora": "11:00",
+      "recibido": "10:35",
+      "estado": "listo",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Café pasado",
+          "importe": 4,
+          "detalle": "Empaque para llevar"
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Galletas de avena",
+          "importe": 3.5
+        }
+      ],
+      "preparacion": "10:42",
+      "listo": "10:55"
+    },
+    {
+      "codigo": "PED-4838",
+      "comensal": "joaquin.bravo@aloe.ulima.edu.pe",
+      "hora": "11:00",
+      "recibido": "10:30",
+      "estado": "listo",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Sándwich mixto",
+          "importe": 9,
+          "detalle": "Pan francés"
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Café americano",
+          "importe": 4
+        }
+      ],
+      "preparacion": "10:40",
+      "listo": "10:52"
+    },
+    {
+      "codigo": "PED-4801",
+      "comensal": "valeria.rios@aloe.ulima.edu.pe",
+      "hora": "10:00",
+      "recibido": "09:30",
+      "estado": "entregado",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Sándwich de pavo",
+          "importe": 10
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Jugo de naranja",
+          "importe": 5
+        }
+      ],
+      "preparacion": "09:40",
+      "listo": "09:55",
+      "entregado": "10:03"
+    },
+    {
+      "codigo": "PED-4803",
+      "comensal": "marco.paredes@aloe.ulima.edu.pe",
+      "hora": "10:00",
+      "recibido": "09:35",
+      "estado": "entregado",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Tostadas con mermelada",
+          "importe": 6
+        }
+      ],
+      "preparacion": "09:42",
+      "listo": "09:56",
+      "entregado": "10:08"
+    },
+    {
+      "codigo": "PED-4805",
+      "comensal": "renzo.vilchez@aloe.ulima.edu.pe",
+      "hora": "10:30",
+      "recibido": "10:00",
+      "estado": "entregado",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Empanada de carne",
+          "importe": 6.5
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Chicha morada",
+          "importe": 7
+        }
+      ],
+      "preparacion": "10:10",
+      "listo": "10:25",
+      "entregado": "10:34"
+    },
+    {
+      "codigo": "PED-4808",
+      "comensal": "paula.zegarra@aloe.ulima.edu.pe",
+      "hora": "10:30",
+      "recibido": "10:02",
+      "estado": "entregado",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Café pasado",
+          "importe": 4.5
+        }
+      ],
+      "preparacion": "10:12",
+      "listo": "10:26",
+      "entregado": "10:41"
+    },
+    {
+      "codigo": "PED-4812",
+      "comensal": "sofia.cardenas@aloe.ulima.edu.pe",
+      "hora": "11:00",
+      "recibido": "10:20",
+      "estado": "entregado",
+      "items": [
+        {
+          "cantidad": 2,
+          "nombre": "Sándwich de atún",
+          "importe": 16
+        },
+        {
+          "cantidad": 1,
+          "nombre": "Limonada",
+          "importe": 5
+        }
+      ],
+      "preparacion": "10:30",
+      "listo": "10:50",
+      "entregado": "11:05"
+    },
+    {
+      "codigo": "PED-4846",
+      "comensal": "diego.salazar@aloe.ulima.edu.pe",
+      "hora": "12:30",
+      "recibido": "11:12",
+      "estado": "rechazado",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Menú ejecutivo",
+          "importe": 14
+        }
+      ],
+      "motivo": "Producto agotado",
+      "detalle": "Se terminó el menú ejecutivo antes de tu franja de recojo."
+    },
+    {
+      "codigo": "PED-4791",
+      "comensal": "lucia.farfan@aloe.ulima.edu.pe",
+      "hora": "10:30",
+      "recibido": "09:58",
+      "estado": "no_recogido",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Pollo a la plancha",
+          "importe": 12
+        }
+      ],
+      "preparacion": "10:05",
+      "listo": "10:20"
+    },
+    {
+      "codigo": "PED-4847",
+      "comensal": "valeria.rios@aloe.ulima.edu.pe",
+      "hora": "12:30",
+      "recibido": "11:15",
+      "estado": "cancelado",
+      "items": [
+        {
+          "cantidad": 1,
+          "nombre": "Tallarines rojos",
+          "importe": 10
+        }
+      ]
+    }
+  ]
+}
